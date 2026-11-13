@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Modification concurrente de la ligne 1 par main
+=======
+Modification de la ligne 1 par feature-c
+>>>>>>> feature-c
