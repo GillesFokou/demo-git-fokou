@@ -5,3 +5,5 @@ TP 05 - Git distant avec GitHub
 
 Modification réalisée par le développeur B
 
+Nouvelle modification distante du développeur B
+
